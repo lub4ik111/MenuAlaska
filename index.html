@@ -151,7 +151,47 @@
             opacity: 0.85;
         }
 
-        @media (max-width: 480px) {
+        /* Stylizacja stópki z kodem QR */
+        footer {
+            margin-top: 60px;
+            padding-top: 30px;
+            border-top: 1px solid var(--border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .footer-info h3 {
+            font-family: 'Cinzel', serif;
+            color: var(--accent);
+            font-weight: 400;
+            margin-bottom: 5px;
+            letter-spacing: 1px;
+        }
+
+        .footer-info p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        .qr-container {
+            background: #ffffff;
+            padding: 10px;
+            border-radius: 4px;
+            border: 2px solid var(--accent);
+            display: inline-block;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        .qr-container img {
+            display: block;
+            width: 130px;
+            height: 130px;
+        }
+
+        @media (max-width: 768px) {
             .menu-grid {
                 grid-template-columns: 1fr;
             }
@@ -164,6 +204,10 @@
             header h1 {
                 font-size: 1.8rem;
                 letter-spacing: 2px;
+            }
+            footer {
+                flex-direction: column;
+                text-align: center;
             }
         }
     </style>
@@ -597,8 +641,19 @@
             <div class="menu-item"><div class="item-header"><span class="item-name">Lemoniada (0.4 l)</span><div class="item-dots"></div><span class="item-price">14 PLN</span></div></div>
             <div class="menu-item"><div class="item-header"><span class="item-name">Kozel Lane (0.5 l)</span><div class="item-dots"></div><span class="item-price">15 PLN</span></div></div>
         </div>
-
     </div>
+
+    <!-- STOPKA Z KODEM QR DO GOOGLE MAPS -->
+    <footer>
+        <div class="footer-info">
+            <h3>Znajdź nas na mapie</h3>
+            <p>Zeskanuj kod, aby ocenić nas na Google Maps</p>
+        </div>
+        <div class="qr-container">
+            <!-- Dynamicznie generowany kod QR za pomocą api.qrserver.com z przekazanym linkiem do map -->
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https%3A%2F%2Fmaps.app.goo.gl%2F9Du44nASkPZwBfxU6" alt="Kod QR do Google Maps">
+        </div>
+    </footer>
 </div>
 
 </body>
