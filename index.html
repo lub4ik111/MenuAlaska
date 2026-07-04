@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Pensjonat Alaska</title>
+    <!-- Import eleganckiej czcionki szeryfowej do nagłówków -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-primary: #0d1117;     /* Głębokie ciemne tło (Dark Mode) */
+            --bg-card: #161b22;        /* Tło karty identyczne jak na zrzucie ekranu */
+            --text-main: #f0f6fc;      /* Jasny tekst główny */
+            --text-muted: #8b949e;     /* Przygaszony tekst opisów i detali */
+            --accent: #d4af37;         /* Szlachetne złoto z logo Pensjonatu Alaska */
+            --accent-light: #f5e1a4;   /* Jasne złoto do gwiazdek */
+            --border: #21262d;         /* Subtelne ramki separujące */
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-primary);
+            color: var(--text-main);
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: var(--bg-card);
+            padding: 50px 35px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            border-radius: 6px;
+            border: 1px solid var(--border);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        .stars {
+            color: var(--accent-light);
+            font-size: 1.1rem;
+            letter-spacing: 8px;
+            margin-bottom: 8px;
+        }
+
+        header h1 {
+            font-family: 'Cinzel', serif;
+            font-size: 2.6rem;
+            letter-spacing: 4px;
+            color: var(--accent);
+            font-weight: 400;
+            text-transform: uppercase;
+        }
+
+        header p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-top: 8px;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px 50px;
+        }
+
+        .menu-section {
+            margin-bottom: 15px;
+        }
+
+        .section-title {
+            font-family: 'Cinzel', serif;
+            font-size: 1.4rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--accent);
+            border-bottom: 1px solid var(--accent);
+            padding-bottom: 8px;
+            margin-bottom: 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+        }
+
+        .section-title span.en {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            font-weight: 300;
+        }
+
+        .menu-item {
+            margin-bottom: 20px;
+            page-break-inside: avoid;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            font-weight: 600;
+        }
+
+        .item-name {
+            font-size: 1.05rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .item-dots {
+            flex-grow: 1;
+            border-bottom: 1px dotted rgba(212, 175, 55, 0.25);
+            margin: 0 10px 5px 10px;
+        }
+
+        .item-price {
+            font-size: 1.05rem;
+            white-space: nowrap;
+            color: var(--accent);
+        }
+
+        .item-details {
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            margin-top: 4px;
+            font-style: italic;
+            font-weight: 300;
+        }
+
+        .allergens {
+            font-size: 0.75rem;
+            color: #58a6ff;
+            margin-top: 3px;
+            font-style: italic;
+            opacity: 0.85;
+        }
+
+        @media (max-width: 480px) {
+            .menu-grid {
+                grid-template-columns: 1fr;
+            }
+            body {
+                padding: 15px 10px;
+            }
+            .container {
+                padding: 35px 15px;
+            }
+            header h1 {
+                font-size: 1.8rem;
+                letter-spacing: 2px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div class="stars">★★★</div>
+        <h1>Pensjonat Alaska</h1>
+        <p>Karta Menu / Restaurant Menu</p>
+    </header>
+
+    <div class="menu-grid">
+        <!-- PRZYSTAWKI -->
+        <div class="menu-section">
+            <div class="section-title">
+                <span>Przystawki</span>
+                <span class="en">Starters</span>
+            </div>
+            
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Bukiet Krewetek</span>
+                    <div class="item-dots"></div>
+                    <span class="item-price">32 PLN</span>
+                </div>
+                <div class="item-details">Krewetki duszone w białym winie i czosnku / Shrimps stewed in white wine and garlic</div>
+                <div class="allergens">Alergeny: owoce morza, czosnek, mleko</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Tatar Wołowy</span>
+                    <div class="item-dots"></div>
+                    <span class="item-price">30 PLN</span>
+                </div>
+                <div class="item-details">Klasyczna siekana wołowina z marynowanymi dodatkami / Classic chopped beef with pickled vegetables</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Oscypek na gorąco z sosem żurawinowym</span>
+                    <div class="item-dots"></div>
+                    <span class="item-price">20 PLN</span>
+                </div>
+                <div class="item-details">Grilled sheep's cheese with cranberry sauce</div>
+                <div class="allergens">Alergeny: mleko</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Śledź po zieleniecku</span>
+                    <div class="item-dots"></div>
+                    <span class="item-price">16 PLN</span>
+                </div>
+                <div class="item-details">Herring in oil</div>
+                <div class="allergens">Alergeny: ryba</div>
+            </div>
+        </div>
+
+        <!-- ZUPY -->
+        <div class="menu-section">
+            <div class="section-title">
+                <span>Zupy</span>
+                <span class="en">Soups</span>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Zupa Pomidorowa</span>
+                    <div class="item-dots"></div>
+                    <span class="item-price">15 PLN</span>
+                </div>
+                <div class="item-details">Tomato soup</div>
+                <div class="allergens">Alergeny: laktoza, czosnek</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Rosół</span>
+                    <div class="item-dots"></div>
+                    <span class="item-price">16 PLN</span>
+                </div>
+                <div class="item-details">Chicken soup</div>
+                <div class="allergens">Alergeny: gluten, jaja, seler</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Żurek</span>
+                    <div class="item-dots"></div>
+                    <span class="item-price">18 PLN</span>
+                </div>
+                <div class="item-details">Sour soup</div>
+                <div class="allergens">Alergeny: gluten, jaja, seler</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Kwaśnica na żeberkach</span>
+                    <div class="item-dots"></div>
+                    <span class="item-price">20 PLN</span>
+                </div>
+                <div class="item-details">"Kwaśnica" on ribs</div>
+                <div class="allergens">Alergeny: gluten, seler</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Chłodnik Litewski</span>
+                    <div class="item-dots"></div>
+                    <span class="item-price">16 PLN</span>
+                </div>
+                <div class="item-details">Soup with cream served cold</div>
+                <div class="allergens">Alergeny: białko mleka krowiego, jaja</div>
+            </div>
+        </div>
+
+        <!-- DANIA GŁÓWNE -->
+        <div class="menu-section">
+            <div class="section-title">
+                <span>Dania Główne</span>
+                <span class="en">Main Dish</span>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Placek po węgiersku</span>
+                    <div class="item-dots"></div>
+                    <span class="item-price">40 PLN</span>
+                </div>
+                <div class="item-details">Hungaria potato pancake</div>
+                <div class="allergens">Alergeny: gluten, jaja, laktoza</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Grillowany filet z kurczaka</span>
+                    <div class="item-dots"></div>
+                    <span class="item-price">38 PLN</span>
+                </div>
+                <div class="item-details">podawany na szpinaku z frytkami / served on spinach with french fries</div>
+                <div class="allergens">Alergeny: mleko, czosnek</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Schabowy z kością i pieczonymi ziemniakami</span>
+                    <div class="item-dots"></div>
+                    <span class="item-price">45 PLN</span>
+                </div>
+                <div class="item-details">podawany na kapuście zasmażanej / Pork chop with bone and baked potatoes served on fried cabbage</div>
+                <div class="allergens">Alergeny: gluten, jajko, czosnek</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Żeberka w sosie BBQ</span>
+                    <div class="item-dots"></div>
+                    <span class="item-price">43 PLN</span>
+                </div>
+                <div class="item-details">z pieczonymi ziemniakami podawanymi na kapuście zasmażanej / Ribs in BBQ sauce with baked potatoes served on fried cabbage</div>
+                <div class="allergens">Alergeny: gluten</div>
+            </div>
+        </div>
+
+        <!-- SER SMAŻONY -->
+        <div class="menu-section">
+            <div class="section-title">
+                <span>Ser Smażony</span>
+                <span class="en">Fried Cheese</span>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Ser Smażony</span>
+                    <div class="item-dots"></div>
+                    <span class="item-price">34 PLN</span>
+                </div>
+                <div class="item-details">Ser smażony z frytkami i mix sałat / Fried cheese with fries and mix salad</div>
+                <div class="allergens">Alergeny: gluten, jaja, mleko</div>
+            </div>
+        </div>
+
+        <!-- MAKARONY -->
+        <div class="menu-section">
+            <div class="section-title">
+                <span>Makarony</span>
+                <span class="en">Pasta</span>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Makaron z krewetkami</span>
+                    <div class="item-dots"></div>
+                    <span class="item-price">35 PLN</span>
+                </div>
+                <div class="item-details">Pasta with shrimps</div>
+                <div class="allergens">Alergeny: gluten, jaja, skorupiaki, mleko, czosnek</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Makaron z kurczakiem i brokułami w sosie śmietanowym</span>
+                    <div class="item-dots"></div>
+                    <span class="item-price">35 PLN</span>
+                </div>
+                <div class="item-details">Pasta with chicken and broccoli on cream sauce</div>
+                <div class="allergens">Alergeny: gluten, jaja, mleko, czosnek</div>
+            </div>
+        </div>
+
+        <!-- DANIA RYBNE -->
+        <div class="menu-section">
+            <div class="section-title">
+                <span>Dania Rybne</span>
+                <span class="en">Fish</span>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Smażony pstrąg z frytkami i surówką</span>
+                    <div class="item-dots"></div>
+                    <span class="item-price">45 PLN</span>
+                </div>
+                <div class="item-details">Fried trout with fries and salad</div>
+                <div class="allergens">Alergeny: jaja, ryby, gluten</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Grillowany łosoś ze szpinakiem i opiekanymi ziemniakami</span>
+                    <div class="item-dots"></div>
+                    <span class="item-price">48 PLN</span>
+                </div>
+                <div class="item-details">Grilled salmon with spinach and roasted potatoes</div>
+                <div class="allergens">Alergeny: mleko, ryby, czosnek</div>
+            </div>
+        </div>
+
+        <!-- SAŁATKI -->
+        <div class="menu-section">
+            <div class="section-title">
+                <span>Sałatki</span>
+                <span class="en">Salads</span>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Caprese</span>
+                    <div class="item-dots"></div>
+                    <span class="item-price">26 PLN</span>
+                </div>
+                <div class="item-details">Pomidory, mozzarella, bazylia, oliwa z oliwek / Tomatoes, mozzarella, basil, olive oil</div>
+                <div class="allergens">Alergeny: gluten, mleko</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Sałatka z kurczakiem</span>
+                    <div class="item-dots"></div>
+                    <span class="item-price">33 PLN</span>
+                </div>
+                <div class="item-details">Kurczak, papryka, pomidor, ogórek, ser mozzarella, liście sałaty, oliwki, sos winegret, podawana z grzankami / Chicken salad</div>
+                <div class="allergens">Alergeny: gluten, mleko</div>
+            </div>
+        </div>
+
+        <!-- PIEROGI -->
+        <div class="menu-section">
+            <div class="section-title">
+                <span>Pierogi</span>
+                <span class="en">Dumplings</span>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Pierogi Ukraińskie</span>
+                    <div class="item-dots"></div>
+                    <span class="item-price">26 PLN</span>
+                </div>
+                <div class="item-details">Ukrainskie dumplings</div>
+                <div class="allergens">Alergeny: gluten, jaja, mleko</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Pierogi z mięsem</span>
+                    <div class="item-dots"></div>
+                    <span class="item-price">28 PLN</span>
+                </div>
+                <div class="item-details">Pierogi z mięsem</div>
+                <div class="allergens">Alergeny: gluten, jaja</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Pierogi z jagodami</span>
+                    <div class="item-dots"></div>
+                    <span class="item-price">25 PLN</span>
+                </div>
+                <div class="item-details">Blueberry dumpling</div>
+                <div class="allergens">Alergeny: gluten, jaja</div>
+            </div>
+        </div>
+
+        <!-- MENU DLA DZIECI -->
+        <div class="menu-section">
+            <div class="section-title">
+                <span>Menu dla Dzieci</span>
+                <span class="en">Kid's Menu</span>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Polędwiczki drobiowe z frytkami i surówką</span>
+                    <div class="item-dots"></div>
+                    <span class="item-price">25 PLN</span>
+                </div>
+                <div class="item-details">Poultry tenderloin with fries and salad</div>
+                <div class="allergens">Alergeny: gluten, jaja</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Nuggetsy z frytkami i surówką</span>
+                    <div class="item-dots"></div>
+                    <span class="item-price">25 PLN</span>
+                </div>
+                <div class="item-details">Nuggets with fries and salad</div>
+                <div class="allergens">Alergeny: gluten, jaja</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Kulki serowe z frytkami i surówką</span>
+                    <div class="item-dots"></div>
+                    <span class="item-price">25 PLN</span>
+                </div>
+                <div class="item-details">Cheese balls with french fries and salad</div>
+                <div class="allergens">Alergeny: gluten, jaja, mleko</div>
+            </div>
+        </div>
+
+        <!-- DESERY -->
+        <div class="menu-section">
+            <div class="section-title">
+                <span>Desery</span>
+                <span class="en">Desserts</span>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Ciasto Domowe</span>
+                    <div class="item-dots"></div>
+                    <span class="item-price">20 PLN</span>
+                </div>
+                <div class="item-details">Homemade cake</div>
+                <div class="allergens">Alergeny: gluten, jaja, laktoza</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Naleśniki z lodami na gorąco</span>
+                    <div class="item-dots"></div>
+                    <span class="item-price">25 PLN</span>
+                </div>
+                <div class="item-details">Hot pancakes with ice cream</div>
+                <div class="allergens">Alergeny: gluten, jaja, mleko</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Naleśniki z serem</span>
+                    <div class="item-dots"></div>
+                    <span class="item-price">20 PLN</span>
+                </div>
+                <div class="item-details">Hot pancakes</div>
+                <div class="allergens">Alergeny: gluten, jaja, mleko</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Deser Lodowy</span>
+                    <div class="item-dots"></div>
+                    <span class="item-price">20 PLN</span>
+                </div>
+                <div class="item-details">Deser lodowy z owocami, polewą i bitą śmietaną / Ice cream dessert with fruits, topping and whipped cream</div>
+                <div class="allergens">Alergeny: mleko</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Fondant Czekoladowy</span>
+                    <div class="item-dots"></div>
+                    <span class="item-price">20 PLN</span>
+                </div>
+                <div class="item-details">Chocolate fondant</div>
+                <div class="allergens">Alergeny: gluten, jaja</div>
+            </div>
+        </div>
+
+        <!-- NAPOJE GORĄCE -->
+        <div class="menu-section">
+            <div class="section-title">
+                <span>Napoje Gorące</span>
+                <span class="en">Hot Drinks</span>
+            </div>
+            <div class="menu-item"><div class="item-header"><span class="item-name">Kawa Czarna</span><div class="item-dots"></div><span class="item-price">10 PLN</span></div></div>
+            <div class="menu-item"><div class="item-header"><span class="item-name">Kawa Biała</span><div class="item-dots"></div><span class="item-price">10 PLN</span></div></div>
+            <div class="menu-item"><div class="item-header"><span class="item-name">Kawa Latte</span><div class="item-dots"></div><span class="item-price">14 PLN</span></div></div>
+            <div class="menu-item"><div class="item-header"><span class="item-name">Cappuccino</span><div class="item-dots"></div><span class="item-price">12 PLN</span></div></div>
+            <div class="menu-item"><div class="item-header"><span class="item-name">Espresso</span><div class="item-dots"></div><span class="item-price">10 PLN</span></div></div>
+            <div class="menu-item"><div class="item-header"><span class="item-name">Kawa po Irlandzku</span><div class="item-dots"></div><span class="item-price">16 PLN</span></div></div>
+            <div class="menu-item"><div class="item-header"><span class="item-name">Herbata</span><div class="item-dots"></div><span class="item-price">7 PLN</span></div></div>
+            <div class="menu-item"><div class="item-header"><span class="item-name">Herbata z rumem</span><div class="item-dots"></div><span class="item-price">14 PLN</span></div></div>
+            <div class="menu-item"><div class="item-header"><span class="item-name">Czekolada na gorąco</span><div class="item-dots"></div><span class="item-price">14 PLN</span></div></div>
+        </div>
+
+        <!-- DRINKI & ALKOHOLE -->
+        <div class="menu-section">
+            <div class="section-title">
+                <span>Drinki i Alkohole</span>
+                <span class="en">Drinks & Alcohol</span>
+            </div>
+            <div class="menu-item"><div class="item-header"><span class="item-name">Aperol Spritz</span><div class="item-dots"></div><span class="item-price">25 PLN</span></div></div>
+            <div class="menu-item"><div class="item-header"><span class="item-name">Sex On The Beach</span><div class="item-dots"></div><span class="item-price">25 PLN</span></div></div>
+            <div class="menu-item"><div class="item-header"><span class="item-name">Mojito</span><div class="item-dots"></div><span class="item-price">20 PLN</span></div></div>
+            <div class="menu-item"><div class="item-header"><span class="item-name">Cuba Libre</span><div class="item-dots"></div><span class="item-price">15 PLN</span></div></div>
+            <div class="menu-item"><div class="item-header"><span class="item-name">Lemoniada (0.4 l)</span><div class="item-dots"></div><span class="item-price">14 PLN</span></div></div>
+            <div class="menu-item"><div class="item-header"><span class="item-name">Kozel Lane (0.5 l)</span><div class="item-dots"></div><span class="item-price">15 PLN</span></div></div>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
